@@ -1,6 +1,6 @@
 # Movie Title Fix for Windows
 
-[Download the latest Windows x64 installer](https://github.com/snacksontap/movie-title-fix-updates/releases/latest/download/MovieTitleFix-Setup.exe)
+[Download the latest Windows x64 installer](https://github.com/hakusoft-ai/movie-title-fix-updates/releases/latest/download/MovieTitleFix-Setup.exe)
 
 Install once under your Windows account. If you already have version 1.0.2 or later, open **Settings** and select **Check for updates**. The app also checks when it starts and every 15 minutes while running. No GitHub sign-in is required.
 
